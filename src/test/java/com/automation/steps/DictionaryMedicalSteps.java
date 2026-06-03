@@ -22,8 +22,7 @@ public class DictionaryMedicalSteps {
     public void userSeesCompleteList() {
         assertTrue(
                 dictionaryMedicalPage.isCompleteListVisible(),
-                "La lista completa de términos médicos no se cargó correctamente."
-        );
+                "La lista completa de términos médicos no se cargó correctamente.");
     }
 
     @And("the user searches for the term {string}")
@@ -35,7 +34,6 @@ public class DictionaryMedicalSteps {
     public void expectedTermAppearsInResults() {
         assertTrue(
                 dictionaryMedicalPage.areSearchResultsVisible(),
-                "Los resultados de la búsqueda no aparecieron en la pantalla."
-        );
+                "Los resultados de la búsqueda no aparecieron en la pantalla.");
     }
 }

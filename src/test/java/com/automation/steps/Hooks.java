@@ -10,13 +10,11 @@ public class Hooks {
     @Before
     public void setUp() {
 
-        DriverFactory.getDriver();
-    }
+        DriverFactory.getDriver();}
 
 
     @After
     public void tearDown() {
 
-        DriverFactory.quitDriver();
-    }
+        DriverFactory.quitDriver();}
 }

@@ -26,10 +26,4 @@ public class CommonSteps {
     }
 
 
-    //@Given("the user goes to Home App")
-    //public void userGoesApp() {
-        // TODO
-    //}
-
-
 

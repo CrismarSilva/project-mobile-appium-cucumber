@@ -1,7 +1,10 @@
 package com.automation.drivers;
+import utils.ConfigReader;
+
 
 import io.appium.java_client.android.AndroidDriver;
 import io.appium.java_client.android.options.UiAutomator2Options;
+import utils.ConfigReader;
 
 import java.net.MalformedURLException;
 import java.net.URI;
@@ -20,12 +23,15 @@ public class DriverFactory {
 
     public static AndroidDriver createDriver() {
         try {
-            String appiumUrl = "http://192.168.1.17:4723/";
-            String appPath = "C:\\Users\\crisi\\Downloads\\repos\\automation-appium-project-class-feature-appium_class\\app.apk";
-            String deviceName = "R7AX205LYFY";
-            String platformVersion = "15";
-            int commandTimeOut = 120;
-            int implicityWait = 15;
+            String appiumUrl = ConfigReader.getProperty("appiumUrl");
+            String appPath = ConfigReader.getProperty("appPath");
+            String deviceName = ConfigReader.getProperty("deviceName");
+            String platformVersion = ConfigReader.getProperty("platformVersion");
+            int commandTimeOut = Integer.parseInt(ConfigReader.getProperty("commandTimeOut"));
+            int implicityWait = Integer.parseInt(ConfigReader.getProperty("implicityWait"));
+            boolean noReset = Boolean.parseBoolean(ConfigReader.getProperty("noReset"));
+            boolean autoGrantPermissions = Boolean.parseBoolean(ConfigReader.getProperty("autoGrantPermissions"));
+            boolean ignoreHiddenApiError = Boolean.parseBoolean(ConfigReader.getProperty("ignoreHiddenApiPolicyError"));
 
             UiAutomator2Options options = new UiAutomator2Options();
             options.setPlatformName("Android");

@@ -12,7 +12,6 @@ public class LoginSteps {
 
     @And("the user navigates to Login screen")
     public void userNavigatesToLogin() {
-
     }
 
 
@@ -37,8 +36,7 @@ public class LoginSteps {
     public void userViewsWelcome(String expectedText) {
         assertTrue(
                 loginPage.isWelcomeVisible(expectedText),
-                "El mensaje de bienvenida no coincide o no es visible"
-        );
+                "El mensaje de bienvenida no coincide o no es visible");
     }
 
 
@@ -46,7 +44,6 @@ public class LoginSteps {
     public void userViewsError(String expectedError) {
         assertTrue(
                 loginPage.isInvalidCredentials(expectedError),
-                "Invalid credencials. Please try again"
-        );
+                "Invalid credencials. Please try again");
     }
 }
