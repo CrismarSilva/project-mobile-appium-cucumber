@@ -17,19 +17,16 @@ public class BasePage {
 
     public BasePage() {
         this.driver = getDriver();
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
-    }
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));}
 
     protected void click(By locator) {
         WebElement element = wait.until(ExpectedConditions.elementToBeClickable(locator));
-        element.click();
-    }
+        element.click();}
 
     protected void type(By locator, String text) {
         WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
         element.clear();
-        element.sendKeys(text);
-    }
+        element.sendKeys(text);}
 
     protected boolean isEnabled(By locator) {
         try {

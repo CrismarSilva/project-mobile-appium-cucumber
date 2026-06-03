@@ -7,24 +7,16 @@ public class DictionaryMedicalPage extends BasePage {
 
 
     private final By buttonLaunchDictionary = By.xpath(
-            "//android.widget.Button[contains(@resource-id, 'btn_launch_dictionary')]"
-    );
-
+            "//android.widget.Button[contains(@resource-id, 'btn_launch_dictionary')]");
 
     private final By listMedicalTerms = By.xpath(
-            "//androidx.recyclerview.widget.RecyclerView[contains(@resource-id, 'rv_terms')]"
-    );
-
+            "//androidx.recyclerview.widget.RecyclerView[contains(@resource-id, 'rv_terms')]");
 
     private final By inputSearchTerm = By.xpath(
-            "//android.widget.EditText[contains(@resource-id, 'et_search_term')]"
-    );
-
+            "//android.widget.EditText[contains(@resource-id, 'et_search_term')]");
 
     private final By searchResultsContainer = By.xpath(
-            "//androidx.recyclerview.widget.RecyclerView[contains(@resource-id, 'rv_terms')]//android.widget.LinearLayout"
-    );
-
+            "//androidx.recyclerview.widget.RecyclerView[contains(@resource-id, 'rv_terms')]//android.widget.LinearLayout");
 
 
     public void pressDictionaryButton() {

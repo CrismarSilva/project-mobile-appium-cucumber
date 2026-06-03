@@ -8,10 +8,9 @@ import org.junit.platform.suite.api.Suite;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectClasspathResource("features") // Busca tus archivos .feature en src/test/resources/features
-@ConfigurationParameter(key = Constants.GLUE_PROPERTY_NAME, value = "com.automation.steps") // Tus pasos
+@SelectClasspathResource("features")
+@ConfigurationParameter(key = Constants.GLUE_PROPERTY_NAME, value = "com.automation.steps")
 @ConfigurationParameter(key = Constants.PLUGIN_PROPERTY_NAME, value = "pretty, html:target/cucumber-report.html")
 public class RunTest {
-    // Se deja vacía intencionalmente
 }
 
